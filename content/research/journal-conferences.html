@@ -57,33 +57,115 @@
 -->          
     <tr> <!--start of HIGHLIGHTED entry-->
         <td width="250">
-        <img class="image" src="content/research/img/LCSS25.png" alt="invariant funnel, a forward reachable set" border=0 width="250">
+        <div class="image-container">
+            <img class="image static" src="content/research/img/IJRR26.png" alt="Online replanning in a global roadmap of funnels" border="0" width="250">
+            <img class="image gif" src="content/research/img/IJRR26_temp.gif" alt="Online replanning in a global roadmap of funnels" border="0" width="250">
+        </div>
         </td> 
         
-        <!--<td style="background-color:#ffffd0"> -->
         <td class="highlighted">
-        <b><code>computeSOSFunnels</code>: A MATLAB Framework for Invariant Funnel Synthesis using Sum-of-Squares Optimization</b><br>
-        <strong>Mohamed Khalid M Jaffar</strong><br>
-        <i>in preparation for Journal of Open Source Software (JOSS)</i> <br>
+        <b>PiP-X revisited: Online global feedback motion planning in dynamic workspaces using forward reachable funnels</b><br>
+        <strong>Mohamed Khalid M Jaffar</strong>, Yi-Hsuan Chen, Michael Otte<br>
+        <i>under review at International Journal of Robotics Research (IJRR)</i><br>
         <p class="links">
-        [<a href="https://github.com/khalid2696/computeSOSFunnels" target="_blank">Software Release</a>]
-        [<a href="content/research/manuals/computeSOSFunnels_Tutorial.pdf" target="_blank">User Guide</a>]
-<!--        [<a href="">arXiv coming soon!</a>]-->
-<!--        [<a href="https://khalid2696.github.io/SOSFunnels/" target="_blank">Project Page</a>]
---><!--        [<a href="">Video coming soon!</a>]-->
-        <!--        [<a href="bibtex entry">Bibtex</a>]
-        [<a href="doi link">DOI</a>]-->
+        [<a href="https://arxiv.org/abs/2612.40079" target="_blank">arXiv</a>]
+        [<a href="https://github.com/khalid2696/pipx-revisited" target="_blank">Code</a>]
         </p>
         <br>
 
-        Computes finite-time invariant sets, <i>funnels</i> for nonlinear systems using Lyapunov theory and Sum-of-Squares (SOS) programming.
-        Provides safety and stability guarantees, relevant in verified motion planning.
-        <!-- Funnels are finite-time invariant sets, quite useful in feedback motion planning to certify stability, and hence ensuring safety and reliability.
-        This work aims to compute funnels for nonlinear dynamical systems using Lyapunov theory and semi-algebraic programming. 
-        For systems with polynomial vector fields, it leverages sum-of-squares (SOS) programming, leading to computational efficiency. -->
-
-    </td>
+        Builds a sampling-based roadmap of volumetric funnels and rewires it on-the-fly using incremental graph search, giving long-horizon feedback motion plans with real-time updates in changing environments.
+        Validated in simulation on a unicycle, cart-pole, and quadrotor.
+        </td>
     </tr> <!--end of HIGHLIGHTED entry-->
+
+    <tr> <!--start of HIGHLIGHTED entry-->
+        <td width="250">
+        <!-- PLACEHOLDER thumbnail. Idea: GIF of robots moving over an estimated field, next to its uncertainty map -->
+        <a href="https://www.merl.com/publications/TR2026-192" target="_blank"><img class="image" src="content/research/img/CDC26.png" alt="Multi-robot monitoring of a spatio-temporal phenomenon" border=0 width="250"></a>
+        </td> 
+        
+        <td class="highlighted">
+        <b>Adaptive Spatio-Temporal Monitoring using Constrained Mobile Robots</b><br>
+        <strong>Mohamed Khalid M Jaffar</strong>, Stefano Di Cairano, Abraham P. Vinod<br>
+        <i>IEEE Conference on Decision and Control (CDC)</i>, 2026<br>
+        <span class="highlighted-text"><strong>US patent pending</strong></span>
+        <p class="links">
+        [<a href="https://www.merl.com/publications/docs/TR2026-192.pdf" target="_blank">Paper</a>]
+        [<a href="https://www.merl.com/publications/TR2026-192" target="_blank">Publication Page</a>]
+        </p>
+        <br>
+
+        Deploys a team of robots to monitor an unknown, time-varying phenomenon while keeping estimation uncertainty within user-specified bounds.
+        Combines Gaussian processes with integer programming to plan under motion, collision-avoidance, and energy constraints.
+        </td>
+    </tr> <!--end of HIGHLIGHTED entry-->
+
+    <tr> <!--start of HIGHLIGHTED entry-->
+        <td width="250">
+        <!-- PLACEHOLDER thumbnail. Idea: Fig. 2(c), the 3D funnel with inlet and outlet sets, or a GIF of rollouts staying inside it -->
+        <a href="https://arxiv.org/abs/2611.04325" target="_blank"><img class="image" src="content/research/img/TCST26.png" alt="Invariant funnel around a nominal unicycle trajectory" border=0 width="250"></a>
+        </td> 
+        
+        <td class="highlighted">
+        <b>Computing Invariant Reachable Sets through Sum-of-Squares Programming</b><br>
+        <strong>Mohamed Khalid M Jaffar</strong><br>
+        <i>under review at IEEE Transactions on Control Systems Technology (T-CST)</i><br>
+        <p class="links">
+        [<a href="https://arxiv.org/abs/2611.04325" target="_blank">arXiv</a>]
+        [<a href="https://github.com/khalid2696/computeSOSFunnels" target="_blank">Code</a>]
+        </p>
+        <br>
+
+        Presents an end-to-end pipeline for funnel computation using Sum-of-Squares (SOS) programming, from theory to formulation to implementation.
+        Proposes a minimum-volume formulation whose funnels can be sequenced for motion planning.
+        </td>
+    </tr> <!--end of HIGHLIGHTED entry-->
+
+    <tr> <!--start of entry-->
+        <td width="250">
+        <div class="image-container">
+            <img class="image static" src="content/research/img/ICRA27.png" alt="Neural network-accelerated motion planning over graphs of convex sets" border="0" width="250">
+            <img class="image gif" src="content/research/img/ICRA27.gif" alt="Neural network-accelerated motion planning over graphs of convex sets" border="0" width="250">
+        </div>
+        </td> 
+        
+        <td>
+        <b>Accelerating Optimization over Graphs of Convex Sets via Neural Network Approximations</b><br>
+        A Trivedi, S Prajapati, Z Xu, <b>MKM Jaffar</b>, D Rosen, T Padir<br>
+        <i>submitted to International Conference on Robotics and Automation (ICRA)</i>, 2027<br>
+        <p class="links">
+        [<a href="https://neural-gcs.github.io/" target="_blank">Project Page</a>]
+        [<a href="https://arxiv.org/abs/2608.15440" target="_blank">arXiv</a>]
+        </p>
+        <br>
+
+        Replaces the costly convex relaxation in Graphs of Convex Sets (GCS) with a graph attention network that predicts promising paths.
+        Plans up to two orders of magnitude faster than nominal GCS, at the cost of some suboptimality.
+        </td>
+    </tr> <!--end of entry-->
+
+    <tr> <!--start of entry-->
+        <td width="250">
+        <div class="image-container">
+            <img class="image static" src="content/research/img/ACC27.png" alt="Cart-pole swing-up and stabilization" border="0" width="250">
+            <img class="image gif" src="content/research/img/ACC27.gif" alt="Cart-pole swing-up and stabilization" border="0" width="250">
+        </div>
+        </td> 
+        
+        <td>
+        <b>Reachability Guarantees for Cart-Pole Swing-Up and Stabilization</b><br>
+        <strong>Mohamed Khalid M Jaffar</strong><br>
+        <i>submitted to American Control Conference (ACC)</i>, 2027<br>
+        <p class="links">
+        [<a href="https://arxiv.org/abs/2606.28627" target="_blank">arXiv</a>]
+        [<a href="https://github.com/khalid2696/cartpole_swing_analysis" target="_blank">Code</a>]
+        </p>
+        <br>
+
+        Analyzes a switched energy-based/LQR controller that swings up and balances a cart-pole.
+        Links the swing-up control law's almost-global convergence to the local stabilizer's certified region of attraction, with the handoff verified numerically.
+        </td>
+    </tr> <!--end of entry-->
 
     <tr> <!--start of entry-->
         <td width="250">
@@ -105,9 +187,6 @@
         </p>
         <br>
         Presents a cross-attention algorithm for quadruped robots that fuses visual and proprioceptive data to adaptively adjust gait on diverse terrains: asphalt, grass, dense vegetation, gravel, and sand.
-        
-        <!-- This algorithm for quadruped robots uses cross attention to fuse terrain representations derived from visual and proprioceptive inputs for gait adjustment. 
-        The cross-attention mechanism selects and integrates the most relevant features from each modality to adaptively adjust the robot's gait in response to varying terrains such as asphalt, grass, dense vegetation, gravel, and sand.  -->
         </td>
     </tr> <!--end of entry-->
 
@@ -136,12 +215,7 @@
 
         Proposes nonlinear, geometric control laws for quadrotors to maintain position tracking despite rotor failure(s). 
         Introduces a novel motion control strategy to safely land a quadrotor with just one functional rotor.
-        <!-- Presents a reduced-attitude control approach for robust post-failure maneuvering. -->
-        
-        <!-- This work proposes nonlinear control policies for position tracking in quadrotors that have lost one, two-opposite, or even three rotors. 
-        The strategy is to control the axis about which the faulty vehicle spins, referred to as reduced attitude, and tilt this axis to steer the post-fault vehicle towards the desired position. 
-        A key contribution of this work is its motion control strategy to safely land a quadrotor with just one functional rotor. -->
-    </td>
+        </td>
     </tr> <!--end of HIGHLIGHTED entry-->
 
     <tr> <!--start of entry-->
@@ -164,9 +238,7 @@
         </p>
         <br>
         Integrates vision-language models (VLMs) with proprioceptive sensing to estimate terrain properties such as deformability and slipperiness, enabling robust outdoor robot navigation.
-        <!-- To make mobile robots capable of handling diverse terrain conditions, this work uses vision-language models (VLMs) integrated with physical grounding to assess terrains' intrinsic properties such as deformability and slipperiness.         
-        It uses proprioceptive-based sensing to estimate the terrain's physical properties,
-        and those subsequently inform both the local and global planners for real-time trajectory replanning. -->
+        </td>
     </tr> <!--end of entry-->
     
 
@@ -190,10 +262,6 @@
 
         Uses VLMs and large language models (LLMs) to interpret human instructions and generate behavioral cost maps, guiding autonomous robot navigation in dynamic outdoor spaces.
         Leverages an unconstrained MPC planner to follow both navigation goals and behavioral guidelines.
-        <!-- This work leverages Vision Language Models (VLMs) for autonomous robot navigation in outdoor scenes guided by human instructions. 
-        Human commands are interpreted using LLMs and categorized into navigation instructions and behavioral guidelines. 
-        Based on the guidelines, a behavioral cost map is computed and integrated with the occupancy map for navigation. 
-        To navigate in dynamic outdoor settings, an unconstrained MPC-based planner that prioritizes both reaching landmarks and following behavioral guidelines is used.  -->
         </td>
     </tr> <!--end of entry-->
 
@@ -222,9 +290,7 @@
 
         Augments a nonlinear MPC with an L1 adaptive controller to stabilize an inverted pendulum on a quadrotor during trajectory tracking.
         Achieves robustness under modeling uncertainties and parameter mismatches.
-        <!-- We combine the canonical problem of stabilizing an inverted pendulum with quadcopter trajectory tracking to study the control of 'flying inverted pendulum'. 
-        This work presents an adaptive model-predictive controller strategy: a nominal nonlinear MPC is augmented with an L1 adaptive controller that enables fast adaptation to modeling uncertainties &ndash; parameter mismatches in particular.  -->
-    </td>
+        </td>
     </tr> <!--end of HIGHLIGHTED entry-->
 
     <tr> <!--start of HIGHLIGHTED entry-->
@@ -277,7 +343,7 @@
         the policy is trained on dynamics information extracted from
         the state-action history through recurrent neural networks
         (RNNs). Additionally, our experiments demonstrate shortcomings of applying actor-critic architecture that use end-to-end RNNs, for the specific case of uncertain dynamics. -->
-    </td>
+        </td>
     </tr> <!--end of entry-->
 
     <tr> <!--start of HIGHLIGHTED entry-->
@@ -288,13 +354,11 @@
         </div>
     
         </td> 
-        
-        
         <td class="highlighted">
         <b>PiP-X: Funnel-Based Online Feedback Motion Planning/Replanning in Dynamic Environments</b><br>
         <strong>Mohamed Khalid M Jaffar</strong>, Michael Otte<br>
         <i>World Symposium on Algorithmic Foundations of Robotics (WAFR)</i>, 2022 <br>
-        <span class="highlighted-text"><strong>Best Paper Consideration</strong></span> &mdash; also appears as a book chapter in <i>Springer Proceedings in Advanced Robotics</i>, 2023
+        <span class="highlighted-text"><strong>Best Paper Consideration</strong></span> &mdash; also appears as a book chapter in <i>Springer Proceedings in Advanced Robotics</i>
         <p class="links">
         [<a href="https://link.springer.com/chapter/10.1007/978-3-031-21090-7_9" target="_blank">Book chapter</a>]
         [<a href="https://arxiv.org/abs/2202.00772" target="_blank">arXiv</a>]
@@ -307,12 +371,9 @@
         </p>
         <br>
 
-        Introduces a unified framework that represents funnel networks as graphs, enabling fast feedback motion planning for mobile robots in dynamic workspaces.
+        Introduces a unified framework that represents funnel roadmaps as graphs, enabling fast feedback motion planning for mobile robots in dynamic workspaces.
         Combines Lyapunov analysis, sampling-based motion planning, and graph search to ensure real-time replanning. 
-        <!-- We introduce an online sampling-based feedback motion re-planning algorithm using finite-time invariant sets &ndash; 'funnels'. 
-        This work combines concepts from nonlinear systems analysis, sampling-based motion planning, and graph-search to create a single framework that enables motion planning/replanning for general nonlinear systems in a dynamic workspace. 
-        One of the key contributions is a graph data structure to represent a network of volumetric funnels, enabling the use of D*Lite for quick graph rewiring in response to changes in obtacle space.  -->
-    </td>
+        </td>
     </tr> <!--end of HIGHLIGHTED entry-->
 
     <tr> <!--start of entry-->
@@ -337,9 +398,6 @@
 
         Compares five state-of-the-art task allocation algorithms (CBAA, ACBBA, DHBA, HIPC, and PI) for multi-agent systems under <i>imperfect communication</i>, highlighting trade-offs in performance.
         Communication losses modeled using Bernoulli, Gilbert-Elliot, and Rayleigh Fading.
-        <!-- We compare the performance of five state of the art decentralized task allocation algorithms under imperfect communication conditions. 
-        The decentralized algorithms we consider are CBAA, ACBBA, DHBA, HIPC and PI. 
-        All algorithms are evaluated using three different models of communication, including the Bernoulli model, the Gilbert-Elliot model, and the Rayleigh Fading model.  -->
         </td>
     </tr> <!--end of entry-->
 
@@ -365,9 +423,6 @@
 
         Proposes a cascaded nonlinear control approach for robust quadrotor flight in indoor environments.
         Compares against PI-PID, Backstepping, and Sliding Mode Control (SMC) through simulations and test-bench experiments under external disturbances. 
-        <!-- In this paper we propose a cascaded approach for the full control of a quadrotor operating in indoor spaces. 
-        Sliding mode controller with a saturation function is applied to achieve robust attitude tracking performance without control chattering. 
-        The robustness and effectiveness of the proposed control law are validated through simulations and experiments under external disturbances.  -->
         </td>
     </tr> <!--end of HIGHLIGHTED entry-->
 
