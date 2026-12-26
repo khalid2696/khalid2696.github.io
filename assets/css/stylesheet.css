@@ -54,6 +54,12 @@ a.new-tab::after {
 	margin-bottom:0pt;
 }
 
+/* Keep the wide gap between links, but not between words within a link */
+.links a,
+.links i {
+	word-spacing: normal;
+}
+
 .mainlinks{
 	word-spacing: 5pt;
 	margin-top:2pt;
