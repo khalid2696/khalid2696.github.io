@@ -245,13 +245,13 @@ body.dark-mode {
 }
 
 .hero-bio-degree {
-    font-size: 1.22rem;
+    font-size: 1.24rem;
     line-height: 1.45;
-    margin: 0 0 1pt 0;
+    margin: 0 0 3pt 0;
 }
 
 .hero-bio {
-    font-size: 1.13rem;
+    font-size: 1.12rem;
     line-height: 1.45;
     margin: 0 0 14pt 0;
 }
