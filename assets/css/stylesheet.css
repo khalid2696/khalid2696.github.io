@@ -61,11 +61,37 @@ a.new-tab::after {
 }
 
 .mainlinks{
-	word-spacing: 5pt;
 	margin-top:2pt;
 	margin-bottom:0pt;
 	text-align:center;
-	font-size:150%;
+	font-size:140%;
+}
+
+/* Section links: site link color, thin dividers, teal underline on hover */
+.mainlinks a {
+	position: relative;
+	display: inline-block;
+	margin: 0 11pt;
+	padding: 2pt 0;
+	border-bottom: 2px solid transparent;
+}
+
+.mainlinks a + a::before {
+	content: "";
+	position: absolute;
+	left: -14pt;
+	top: 20%;
+	height: 60%;
+	border-left: 1px solid #999999;
+}
+
+.mainlinks a:hover,
+.mainlinks a:focus,
+body.dark-mode .mainlinks a:hover,
+body.dark-mode .mainlinks a:focus {
+	color: var(--hero-accent);
+	border-bottom-color: var(--hero-accent);
+	text-decoration: none;
 }
 
 #cv {
@@ -190,3 +216,71 @@ body.dark-mode code {
     background-color: #222;
     color: #ffb86c;
 } */
+
+/* Header next to the profile photo */
+:root {
+    --hero-accent: #00796b; /* teal, alternative: #00798c */
+    --hero-muted: #555555;
+}
+
+body.dark-mode {
+    --hero-accent: #4dd0b8;
+    --hero-muted: #bbbbbb;
+}
+
+.hero-name {
+    font-size: 2.2rem;
+    margin: 0 0 12pt 0;
+}
+
+.hero-line {
+    font-size: 1.5rem;
+    font-weight: bold;
+    line-height: 1.25;
+    margin: 0 0 12pt 0;
+}
+
+.hero-accent {
+    color: var(--hero-accent);
+}
+
+.hero-bio-degree {
+    font-size: 1.22rem;
+    line-height: 1.45;
+    margin: 0 0 1pt 0;
+}
+
+.hero-bio {
+    font-size: 1.13rem;
+    line-height: 1.45;
+    margin: 0 0 14pt 0;
+}
+
+.hero-links {
+    margin: 0 0 10pt 0;
+    font-size: 1.05rem;
+}
+
+.hero-links a {
+    display: inline-block;
+    padding: 4pt 9pt;
+    margin: 0 3pt 5pt 0;
+    border: 1px solid currentColor;
+    border-radius: 14pt;
+    white-space: nowrap;
+}
+
+.hero-email {
+    color: var(--hero-muted);
+    margin: 0;
+    font-weight: bold;
+    font-size: 1.07rem;
+}
+
+
+/* Glide to in-page links, unless the visitor's device asks for reduced motion */
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
+}
